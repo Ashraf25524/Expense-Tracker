@@ -1,0 +1,12 @@
+[
+    {
+        "Amount": 500.0,
+        "Category": "School fees",
+        "Description": "This money is to pay the school fees of the second semester."
+    },
+    {
+        "Amount": 400.0,
+        "Category": "Data",
+        "Description": "This is the money I spent on data every five months."
+    }
+]
